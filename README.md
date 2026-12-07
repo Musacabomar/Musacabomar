@@ -83,3 +83,9 @@ I am focused on becoming a stronger **AI Engineer**, with a long-term direction 
 *Building practical AI systems, one project at a time.*
 
 </div>
+
+## Connect
+
+- **TikTok:** [@muscab.ai3](https://www.tiktok.com/@muscab.ai3)
+- **GitHub:** [@Musacabomar](https://github.com/Musacabomar)
+
